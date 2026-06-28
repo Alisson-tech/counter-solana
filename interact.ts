@@ -19,8 +19,8 @@ async function main() {
   const provider = new anchor.AnchorProvider(connection, wallet, { commitment: "confirmed" });
   anchor.setProvider(provider);
 
-  const programId = new PublicKey("CUC3uYmZae1Gm2uhFNtAcfEKaarRuEDw5ynSBdGGv7uC");
-  
+  const programId = new PublicKey("FuxaEtkyJrSK2BRUGtvwm69wyfZJJvKDwtLuC89gRGdr");
+
   // Use anchor.workspace to load the program automatically
   const program = anchor.workspace.Counter as anchor.Program<Counter>;
   console.log("📋 Program ID:", program.programId.toBase58());
